@@ -3,14 +3,14 @@
   <img alt="saxill's GitHub profile" src="dark_mode.svg" />
 </picture>
 
-- 🔭 I'm currently working on [Zara](https://sahilchanna.co.in/#zara)
-- 👨‍💻 All of my projects are available at [sahilchanna.co.in](https://sahilchanna.co.in)
+- 🔭 I'm currently working on [Zara](https://sahilchanna.vercel.app/#zara)
+- 👨‍💻 All of my projects are available at [sahilchanna.vercel.app](https://sahilchanna.vercel.app)
 
 - 💬 Ask me about **Python ,Ai, Ml.**
 
 - 📫 How to reach me **admin@sahilchanna.co.in**
 
-- 📄 Know about my experiences [sahilchanna.co.in](https://sahilchanna.co.in)
+- 📄 Know about my experiences [sahilchanna.vercel.app](https://sahilchanna.vercel.app)
 
 - ⚡ Fun fact **i think i am crazy**
 
