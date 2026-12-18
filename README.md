@@ -8,7 +8,7 @@
 
 - 💬 Ask me about **Python ,Ai, Ml.**
 
-- 📫 How to reach me **admin@sahilchanna.co.in**
+- 📫 How to reach me **xsxhilx21@gmail.com**
 
 - 📄 Know about my experiences [sahilchanna.vercel.app](https://sahilchanna.vercel.app)
 
