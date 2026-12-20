@@ -3,7 +3,7 @@
   <img alt="saxill's GitHub profile" src="dark_mode.svg" />
 </picture>
 
-- 🔭 I'm currently working on [Zara](https://sahilchanna.vercel.app/#zara)
+- 🔭 I'm currently working on [Zara](https://github.com/Zara-Agent/Zara-Agent), a personal AI agent that runs 24/7 on a Raspberry Pi 5
 - 👨‍💻 All of my projects are available at [sahilchanna.vercel.app](https://sahilchanna.vercel.app)
 
 - 💬 Ask me about **Python ,Ai, Ml.**
@@ -13,6 +13,19 @@
 - 📄 Know about my experiences [sahilchanna.vercel.app](https://sahilchanna.vercel.app)
 
 - ⚡ Fun fact **i think i am crazy**
+
+<h3 align="left">Zara, my flagship project:</h3>
+
+| Repo | What it is |
+|---|---|
+| [**Zara-Agent**](https://github.com/Zara-Agent/Zara-Agent) | The agent itself: Telegram + Discord, memory, tools, six personas |
+| [**Zara-Code**](https://github.com/Zara-Agent/Zara-Code) | Terminal coding agent (Ink TUI, git worktrees) |
+| [**Zara-Craft**](https://github.com/Zara-Agent/Zara-Craft) | Voxel world in the browser (Three.js) |
+| [**Zara-Desktop**](https://github.com/Zara-Agent/Zara-Desktop) | Desktop cockpit (Tauri) |
+| [**zara-os**](https://github.com/Zara-Agent/zara-os) | React PWA front end |
+| [**Zara-Watchdog**](https://github.com/Zara-Agent/Zara-Watchdog) | Uptime watchdog |
+
+All built under [@Zara-Agent](https://github.com/Zara-Agent). Details at [sahilchanna.vercel.app/#zara](https://sahilchanna.vercel.app/#zara).
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
